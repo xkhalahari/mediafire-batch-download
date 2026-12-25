@@ -1,9 +1,13 @@
 // ==UserScript==
-// @name         MediaFire - Baixar arquivos selecionados em lote
+// @name         MediaFire Batch Downloader — Baixar arquivos selecionados em lote
 // @namespace    https://local.tools/mediafire-batch-download
-// @version      1.0.0
-// @description  Marque vários arquivos numa pasta do MediaFire e baixe todos de uma vez, um por um, com filtro, progresso e opção de incluir subpastas.
+// @version      1.1.0
+// @description  Marque vários arquivos de uma pasta do MediaFire e baixe todos de uma vez / Batch download selected files from a MediaFire folder / Пакетная загрузка выбранных файлов из папки MediaFire
 // @author       OpenCode
+// @license      MIT
+// @homepageURL  https://github.com/xkhalahari/mediafire-batch-download
+// @downloadURL  https://raw.githubusercontent.com/xkhalahari/mediafire-batch-download/main/mediafire-baixar-selecionados.user.js
+// @updateURL    https://raw.githubusercontent.com/xkhalahari/mediafire-batch-download/main/mediafire-baixar-selecionados.user.js
 // @match        https://www.mediafire.com/folder/*
 // @match        https://mediafire.com/folder/*
 // @match        https://www.mediafire.com/file/*

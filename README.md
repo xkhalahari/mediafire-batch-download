@@ -2,6 +2,10 @@
 
 [🇧🇷 Português](README.md) · [🇬🇧 English](README.en.md) · [🇷🇺 Русский](README.ru.md)
 
+[![Tampermonkey](https://img.shields.io/badge/Tampermonkey-userscript-2b6cb0?logo=tampermonkey)](https://www.tampermonkey.net/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/xkhalahari/mediafire-batch-download?style=social)](https://github.com/xkhalahari/mediafire-batch-download/stargazers)
+
 Userscript para [Tampermonkey](https://www.tampermonkey.net/) (também funciona em Violentmonkey) que lista **todos os arquivos de uma pasta do MediaFire**, permite marcar os que você quer e baixá-los um por um, com intervalo, filtro e log de progresso.
 
 ## O que faz
@@ -14,6 +18,8 @@ Userscript para [Tampermonkey](https://www.tampermonkey.net/) (também funciona 
 - Botão **Parar**, painel recolhível e log com o resultado de cada arquivo
 
 ## Instalação
+
+**[👉 Instalar com 1 clique no Tampermonkey](https://raw.githubusercontent.com/xkhalahari/mediafire-batch-download/main/mediafire-baixar-selecionados.user.js)** (o Tampermonkey detecta o `.user.js` e abre a tela de instalação; ou siga os passos manuais abaixo)
 
 1. Instale o [Tampermonkey](https://www.tampermonkey.net/) no seu navegador
 2. Abra o Tampermonkey → **Painel → Adicionar novo script**
