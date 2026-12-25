@@ -5,6 +5,8 @@
 // @description  Marque vários arquivos de uma pasta do MediaFire e baixe todos de uma vez / Batch download selected files from a MediaFire folder / Пакетная загрузка выбранных файлов из папки MediaFire
 // @author       OpenCode
 // @license      MIT
+// @contributionURL     https://xkhalahari.github.io/apoio/
+// @contributionAmount  R$ 5,00
 // @homepageURL  https://github.com/xkhalahari/mediafire-batch-download
 // @downloadURL  https://raw.githubusercontent.com/xkhalahari/mediafire-batch-download/main/mediafire-baixar-selecionados.user.js
 // @updateURL    https://raw.githubusercontent.com/xkhalahari/mediafire-batch-download/main/mediafire-baixar-selecionados.user.js
