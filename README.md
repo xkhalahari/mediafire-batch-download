@@ -1,5 +1,7 @@
 # MediaFire — Baixar arquivos selecionados em lote
 
+[🇧🇷 Português](README.md) · [🇬🇧 English](README.en.md) · [🇷🇺 Русский](README.ru.md)
+
 Userscript para [Tampermonkey](https://www.tampermonkey.net/) (também funciona em Violentmonkey) que lista **todos os arquivos de uma pasta do MediaFire**, permite marcar os que você quer e baixá-los um por um, com intervalo, filtro e log de progresso.
 
 ## O que faz
